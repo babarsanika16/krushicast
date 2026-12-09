@@ -42,7 +42,7 @@ KrushiCast/
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/KrushiCast.git
+git clone https:https://github.com/babarsanika16/krushicast.git
 
 2. Open Project Folder
 
